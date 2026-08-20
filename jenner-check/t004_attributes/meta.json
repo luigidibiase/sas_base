@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_attributes",
+  "source_file": "attributes.sas",
+  "source_blob_sha": "f18bfe643b2dfa2aa2a7926aa0adac1387b07a10",
+  "source_commit": "13e7d8ba7539134853a35c10cbdd506b24723de8",
+  "notes": "Attributes_03 (ATTRIB with LENGTH + LABEL) and the Interest compound-interest FORMAT example, verbatim, including the original DATALINES. Kept the author's own PROC PRINT with label/noobs and title. No substitution needed."
+}

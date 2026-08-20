@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_filters",
+  "source_file": "filters.sas",
+  "source_blob_sha": "a261e4099c098f43ffe3e1b4e2b510669aa17073",
+  "source_commit": "13e7d8ba7539134853a35c10cbdd506b24723de8",
+  "notes": "Filter_01-05 from filters.sas (WHERE / IF row filters on sashelp.class); the two Filter_06 variants (labelled ERRORS in source, deliberately reference an undefined where-clause column) were left out. Added a final PROC PRINT to surface output. No data substitution needed (sashelp.class)."
+}

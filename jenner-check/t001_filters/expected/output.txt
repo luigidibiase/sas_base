@@ -1,0 +1,11 @@
+
+   Name  Sex  Age  Height  Weight  Height_cm
+Bethany  F     14    63.8     105    162.052
+Ethan    M     15      68     130     172.72
+George   M     14    65.5     115     166.37
+Julia    F     15      64     108     162.56
+Kevin    M     16    70.5     145     179.07
+Oscar    M     15    67.2     128    170.688
+Quinn    M     13      63     100     160.02
+Samuel   M     14      66     120     167.64
+

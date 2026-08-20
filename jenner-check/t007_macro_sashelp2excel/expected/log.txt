@@ -1,0 +1,58 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA mylib_docenti
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote mylib_docenti (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mylib_corsi
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote mylib_corsi (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library MYLIB assigned path=..
+NOTE: DATA mylib.docenti
+
+
+NOTE: Read 3 rows from mylib_docenti.
+NOTE: Wrote mylib.docenti (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mylib.corsi
+
+
+NOTE: Read 3 rows from mylib_corsi.
+NOTE: Wrote mylib.corsi (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable TAB1 = CORSI
+NOTE: Macro variable TAB2 = DOCENTI
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable COUNT =        2
+NOTE: PROC SQL statement used.
+--- mylib.CORSI
+--- CORSI exported successfully.
+NOTE: PROC EXPORT data=mylib.CORSI outfile=./CORSI.csv
+
+NOTE: Exported 3 rows to ./CORSI.csv.
+--- mylib.DOCENTI
+--- DOCENTI exported successfully.
+NOTE: PROC EXPORT data=mylib.DOCENTI outfile=./DOCENTI.csv
+
+NOTE: Exported 3 rows to ./DOCENTI.csv.
