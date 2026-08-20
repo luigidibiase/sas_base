@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_proc_means",
+  "source_file": "proc/proc_means.sas",
+  "source_blob_sha": "88e34946b5fdd9f31696ef2df5527118de3683b5",
+  "source_commit": "13e7d8ba7539134853a35c10cbdd506b24723de8",
+  "notes": "Full PROC MEANS walkthrough on sashelp.cars (var, maxdec, extra stats, output, class) verbatim, plus a final PROC PRINT of means_cars to surface output. No substitution needed."
+}

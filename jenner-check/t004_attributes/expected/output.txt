@@ -1,0 +1,18 @@
+                                                   Master Class 2022
+
+
+ LastName        Name           Entreprise Email                                      Subject
+Fulvio     Barcellona  f.barcellona@majorbit.com  Direttore
+Barnaba    Pazzaglini  b.pazzaglini@majorbit.com  Enterprise Guide e Data Integration Studio
+Adolfo     Di Fonzo    a.difonzo@majorbit.com     Base Dati
+Arianno    Fregoli     a.fregoli@majorbit.com     Linguaggio SQL
+Luigi      Di Biase    d.dibase@majorbit.com      Programmaione SAS Base e Python
+Luca       Fuoco       l.fuoco@majorbit.com       Programmazione SAS Macro
+Antonella  Tavone      a.tavone@majorbit.com      Visual Analytics e Visual Statistics (Viya)
+Cristian   Botti       c.botti@majorbit.com       SAS Model Studio
+
+Year  Start_Amount   i  Interest       Total
+   1    $10,000.00  5%   $500.00  $10,500.00
+   2    $10,500.00  5%   $525.00  $11,025.00
+   3    $11,025.00  5%   $551.25  $11,576.25
+

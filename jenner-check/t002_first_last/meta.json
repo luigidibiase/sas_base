@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_first_last",
+  "source_file": "first_last.sas",
+  "source_blob_sha": "47df959bdc352888d7d1717defdf6b106a349fed",
+  "source_commit": "13e7d8ba7539134853a35c10cbdd506b24723de8",
+  "notes": "PROC SORT + first./last. automatic variables on sashelp.class, verbatim. Added a final PROC PRINT to surface output. No substitution needed."
+}

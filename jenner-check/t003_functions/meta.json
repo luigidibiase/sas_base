@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_functions",
+  "source_file": "functions.sas",
+  "source_blob_sha": "f33a48d1b11b3e5f5c4f1b115f788a90e1253772",
+  "source_commit": "13e7d8ba7539134853a35c10cbdd506b24723de8",
+  "notes": "SUBSTR/LENGTH on sashelp.cars/sashelp.class plus the DATALINES-based Tests/Avg_Test example (MEAN/MIN/MAX), verbatim. Added a final PROC PRINT. No substitution needed."
+}

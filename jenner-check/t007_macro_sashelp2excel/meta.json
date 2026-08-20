@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_macro_sashelp2excel",
+  "source_file": "macro_save_tables.sas",
+  "source_blob_sha": "3dbe1478b2f14e983bd9d62c7f123bf4079fe957",
+  "source_commit": "13e7d8ba7539134853a35c10cbdd506b24723de8",
+  "notes": "The %sashelp2excel macro definition is byte-for-byte the author's (dictionary.tables lookup, %do loop, proc export), only the dbms=xlsx literal was changed to dbms=csv and the hardcoded outfile path (C:/Users/luigi/.../sashelp/&tab...xlsx) was changed to a relative ./&tab...csv, and a 'replace' option was added so re-runs don't error. Called against a small mock library MYLIB (two DATALINES tables) built for this bundle, standing in for the author's local sashelp export target \u2014 the macro has no caller elsewhere in the repo, so this bundle supplies one."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_proc_freq",
+  "source_file": "proc/proc_freq.sas",
+  "source_blob_sha": "140929f36a3d80b5c10ed4a7a0705b3c2cef8095",
+  "source_commit": "13e7d8ba7539134853a35c10cbdd506b24723de8",
+  "notes": "Full PROC FREQ walkthrough on sashelp.cars (basic, order=freq, by-group, cross-tab, out=) verbatim. No substitution needed."
+}
